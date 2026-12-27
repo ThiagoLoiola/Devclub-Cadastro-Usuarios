@@ -1,16 +1,32 @@
-# React + Vite
+# Cadastro de Usuários
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação front-end de cadastro de usuários desenvolvida com React e Vite, integrada a uma API REST.
 
-Currently, two official plugins are available:
+## Funcionalidades
+- Cadastrar usuário com nome, idade e e-mail (`POST /usuarios`)
+- Listar usuários cadastrados (`GET /usuarios`), com avatar gerado a partir do nome
+- Excluir usuário (`DELETE /usuarios/:id`), atualizando a lista na tela
+- Navegação entre telas com React Router
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
+- React
+- Vite
+- React Router DOM
+- Axios (consumo de API REST)
+- styled-components
+- ESLint
 
-## React Compiler
+## Como rodar
+Pré-requisito: a API de usuários rodando em `http://localhost:3000` (o front-end consome essa API; ela não faz parte deste repositório).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Estrutura
+- `src/pages/Home` — tela de cadastro
+- `src/pages/ListUsers` — tela de listagem e exclusão
+- `src/components` — componentes reutilizáveis (Button, Title, Background, TopBackground)
+- `src/services/api.js` — configuração do Axios
+- `src/routes.jsx` — rotas da aplicação
