@@ -16,14 +16,6 @@ Aplicação front-end de cadastro de usuários desenvolvida com React e Vite, in
 - styled-components
 - ESLint
 
-## Como rodar
-Pré-requisito: a API de usuários rodando em `http://localhost:3000` (o front-end consome essa API; ela não faz parte deste repositório).
-
-```bash
-npm install
-npm run dev
-```
-
 ## Estrutura
 - `src/pages/Home` — tela de cadastro
 - `src/pages/ListUsers` — tela de listagem e exclusão
